@@ -26,8 +26,7 @@ function init () {
   ctx = cvs.getContext("2d");
 
   fit_flare_canvas();
-  //get_flare_values();
-
+  
   var fire = new flare("screen");
 
   wait_for_anim(fire);
