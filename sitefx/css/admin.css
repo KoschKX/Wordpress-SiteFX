@@ -1,0 +1,181 @@
+/* GLOBALS */
+
+	:root{
+		--colorA: #cacaca;
+	    --colorB: #aaaaaa;
+	}
+
+
+/* Main */
+	
+	.sitefx #content_wrap{
+		text-align: center;
+		overflow: hidden;
+
+	    border: 1px solid var(--colorB);
+	    border-radius: 12px;
+	}
+
+	.sitefx #main{
+	    width: calc(100% - 4em);
+	    text-align: center;
+	    display: inline-grid;
+	    align-items: end;
+	    align-content: stretch;
+	    padding: 2em;
+	}
+
+	.sitefx #main.initialized{
+		visibility: visible;
+	}
+
+	.sitefx #lc-notice-container {
+	   	display: none !important;
+	}
+
+/* Form */
+
+	.sitefx #controls{
+		display: flex;
+    	flex-direction: row;
+    	flex-wrap: wrap;
+	}
+
+	.sitefx section{
+		width: calc(50% - 2px - 3em);
+	    float: left;
+	    border: 1px solid var(--colorB);
+	    border-radius: 12px;
+	    margin: 0.5em;
+	    padding: 1em;
+	    padding-top: 1.5em;
+
+	    text-align: left;
+	}
+
+	.sitefx .title{
+		text-transform: uppercase;
+	    font-weight: normal;
+	    font-size: 1em;
+	    padding: 0;
+
+	    width: 100%;
+	    text-align: center;
+
+	    position: relative;
+	    top: -1.4em;
+
+	    color: var(--colorB);
+	}
+	.sitefx .title::before,
+	.sitefx .title::after{
+		content: "-";
+		margin-left: 0.5em;
+		margin-right: 0.5em;
+	}
+
+	.sitefx label{
+		margin-right: 0.5em;
+		font-weight: 150;
+	}
+
+	.sitefx .control{
+		display: inline-flex;
+	    flex-direction: row;
+	    align-items: center;
+	    padding: 0.5em;
+	}
+
+	.sitefx input[type=text]{
+    	width: 50%;
+	}
+	
+	.sitefx .range_value{
+		margin-left: 0.5em;
+	}
+	.sitefx .range_value::before{
+		content: "(";
+	}
+	.sitefx .range_value::after{
+		content: ")";
+	}
+
+	/* .sitefx .range_value, */
+	.sitefx button,
+	.sitefx input[type=select]{
+		border-radius: 3px;
+		border: 1px solid transparent;
+		border-color: var(--colorB);
+	}
+
+	.sitefx input[type=radio],
+	.sitefx input[type=checkbox]{
+		margin: 0 1px
+	}
+
+	.sitefx input[type=submit]{
+		margin-left: 0.5em;
+		margin-right: 0.5em;
+	}
+
+/* Messages */
+
+	.sitefx #kosch_message .message{
+		margin-top: 1.5em;
+		padding: 1em;
+	}
+	.sitefx #kosch_message .message.normal{
+		color: peru;
+		background: bisque;
+	}
+	.sitefx #kosch_message .message.success{
+	    color: darkgreen;
+	    background: lightgreen;
+	}
+	.sitefx #kosch_message .message.error{
+		color: darkred;
+		background: lightcoral;
+	}
+
+/* LOADER */
+
+	.sitefx #loader{
+		margin: auto;
+	}
+
+	.sitefx .loading #controls,
+	.sitefx .loading #kosch_message{
+		display: none;
+	}
+	.sitefx .loading #loader{
+		display: block !important;
+	}
+
+/* LAYOUT */
+
+	.sitefx .spacer{
+		height: 2em;
+		width: 100%;
+	}
+
+	.sitefx .center{
+		text-align: center;
+		justify-content: center;
+	}
+
+	.sitefx .full{
+		width: 100%;
+	}
+
+	.sitefx .clear{
+		clear: both;
+	}
+
+/* RESPONSIVE */
+
+	@media  (max-width: 800px) {
+		.sitefx section{
+			width: calc(100% - 2px - 3em);
+		}
+	}
+	
