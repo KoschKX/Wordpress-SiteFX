@@ -1,0 +1,238 @@
+{
+    "name": "Wisps",
+    "description": "Magical floating wisps with interactive glow effects",
+    "version": "1.0.0",
+    "author": "SiteFX",
+    "category": "Magical",
+    "dependencies": [],
+    "settings": {
+        "enabled": true,
+        "opacity": 33,
+        "blendmode": "screen",
+        "mask_id": "#bg",
+        "color_a": "#658a90",
+        "color_b": "#658a90",
+        "color_c": "#00ff00",
+        "static_opacity": 66,
+        "static_falloff": 25,
+        "glow_a": "#ff0000",
+        "glow_b": "#ff0000",
+        "glow_c": "#ff0000",
+        "glow_opacity": 100,
+        "glow_falloff": 50,
+        "glow_target": "ul li a",
+        "glow_target_mobile": "body.mobile,body[data-mobile=true]",
+        "glow_duration": 500,
+        "count": 100,
+        "update_interval": 50,
+        "zindex": 0,
+        "pages": "home"
+    },
+    "files": {
+        "script": "script.js",
+        "style": "style.css",
+        "preview": "preview.png"
+    },
+    "controls": [
+        {
+            "key": "enabled",
+            "label": "Enabled",
+            "type": "toggle",
+            "default": true
+        },
+        {
+            "key": "opacity",
+            "label": "Opacity",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 33
+        },
+        {
+            "key": "blendmode",
+            "label": "Blend Mode",
+            "type": "select",
+            "options": ["color", "color-burn", "color-dodge", "darken", "difference", "exclusion", "hard-light", "hue", "lighten", "luminosity", "multiply", "normal", "overlay", "plus-lighter", "saturation", "screen", "soft-light"],
+            "default": "screen"
+        },
+        {
+            "key": "count",
+            "label": "Count",
+            "type": "range",
+            "min": 10,
+            "max": 200,
+            "step": 10,
+            "default": 100
+        },
+        {
+            "key": "speed",
+            "label": "Speed",
+            "type": "range",
+            "min": 1,
+            "max": 100,
+            "step": 1,
+            "default": 100
+        },
+        {
+            "key": "drift",
+            "label": "Drift",
+            "type": "range",
+            "min": 1,
+            "max": 100,
+            "step": 1,
+            "default": 100
+        },
+        {
+            "key": "damping",
+            "label": "Damping",
+            "type": "range",
+            "min": 1,
+            "max": 100,
+            "step": 1,
+            "default": 100
+        },
+        {
+            "key": "color_a",
+            "label": "Color A",
+            "type": "color",
+            "default": "#658a90"
+        },
+        {
+            "key": "colorb",
+            "label": "Color B",
+            "type": "color",
+            "default": "#658a90"
+        },
+        {
+            "key": "color_c",
+            "label": "Color C",
+            "type": "color",
+            "default": "#00ff00"
+        },
+        {
+            "key": "static_opacity",
+            "label": "Static Opacity",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 66
+        },
+        {
+            "key": "static_falloff",
+            "label": "Static Falloff",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 25
+        },
+        {
+            "key": "static_scale",
+            "label": "Static Size",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 25
+        },
+        {
+            "key": "glow_a",
+            "label": "Glow A",
+            "type": "color",
+            "default": "#ff0000"
+        },
+        {
+            "key": "glow_b",
+            "label": "Glow B",
+            "type": "color",
+            "default": "#ff0000"
+        },
+        {
+            "key": "glow_c",
+            "label": "Glow C",
+            "type": "color",
+            "default": "#ff0000"
+        },
+        {
+            "key": "glow_opacity",
+            "label": "Glow Opacity",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 100
+        },
+        {
+            "key": "glow_falloff",
+            "label": "Glow Falloff",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 50
+        },
+        {
+            "key": "glow_scale",
+            "label": "Glow Size",
+            "type": "range",
+            "min": 1,
+            "max": 100,
+            "step": 1,
+            "default": 25
+        },
+
+        {
+            "key": "glow_duration",
+            "label": "Glow Duration",
+            "type": "range",
+            "min": 100,
+            "max": 2000,
+            "step": 1,
+            "default": 500
+        },
+        {
+            "key": "glow_target",
+            "label": "Glow Target (Separated by comma)",
+            "type": "text",
+            "default": "ul li a"
+        },
+        {
+            "key": "glow_target_mobile",
+            "label": "Glow Target (Mobile - Separated by comma)",
+            "type": "text",
+            "default": "body.mobile,body[data-mobile=true]"
+        },
+        {
+            "key": "framerate",
+            "label": "Framerate (FPS)",
+            "type": "range",
+            "min": 15,
+            "max": 120,
+            "step": 1,
+            "default": 60
+        },
+        {
+            "key": "zindex",
+            "label": "Layer",
+            "type": "range",
+            "min": 0,
+            "max": 999,
+            "step": 1,
+            "default": 0
+        },
+        {
+            "key": "mask_id",
+            "label": "Mask ID",
+            "type": "text",
+            "default": "#bg"
+        },
+        {
+            "key": "pages",
+            "label": "Pages (Separated by comma)",
+            "type": "text",
+            "default": "home"
+        }
+    ]
+}

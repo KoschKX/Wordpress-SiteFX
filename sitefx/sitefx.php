@@ -24,6 +24,7 @@
 
 require __DIR__ . '/functions.php';
 require __DIR__ . '/setup.php';
-require __DIR__ . '/settings.php';
+require __DIR__ . '/effect-manager.php';
+require __DIR__ . '/admin-effects.php';
 
 add_action( 'plugins_loaded', 'sitefx_bootstrap' );

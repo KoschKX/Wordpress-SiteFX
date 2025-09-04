@@ -1,0 +1,86 @@
+{
+    "name": "Frost",
+    "description": "Creates a frosty ice crystal effect on the screen",
+    "version": "1.0.0",
+    "author": "SiteFX",
+    "category": "Seasonal",
+    "dependencies": [],
+    "settings": {
+        "enabled": true,
+        "opacity": 4,
+        "blendmode": "screen",
+        "frequency": 30,
+        "fade_duration": 15,
+        "mask_id": "none",
+        "zindex": 0,
+        "pages": "home"
+    },
+    "files": {
+        "script": "script.js",
+        "style": "style.css",
+        "preview": "preview.png"
+    },
+    "controls": [
+        {
+            "key": "enabled",
+            "label": "Enabled",
+            "type": "toggle",
+            "default": true
+        },
+        {
+            "key": "opacity",
+            "label": "Opacity",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 4
+        },
+        {
+            "key": "blendmode",
+            "label": "Blend Mode",
+            "type": "select",
+            "options": ["color", "color-burn", "color-dodge", "darken", "difference", "exclusion", "hard-light", "hue", "lighten", "luminosity", "multiply", "normal", "overlay", "plus-lighter", "saturation", "screen", "soft-light"],
+            "default": "screen"
+        },
+        {
+            "key": "frequency",
+            "label": "Frequency (seconds)",
+            "type": "range",
+            "min": 5,
+            "max": 120,
+            "step": 5,
+            "default": 30
+        },
+        {
+            "key": "fade_duration",
+            "label": "Fade Duration (%)",
+            "type": "range",
+            "min": 5,
+            "max": 40,
+            "step": 5,
+            "default": 15
+        },
+        {
+            "key": "mask_id",
+            "label": "Mask ID",
+            "type": "text",
+            "default": "none"
+        },
+        {
+            "key": "zindex",
+            "label": "Layer",
+            "type": "range",
+            "min": 0,
+            "max": 999,
+            "step": 1,
+            "default": 0
+        },
+        {
+            "key": "pages",
+            "label": "Pages (Separated by comma)",
+            "type": "text",
+            "default": "home"
+        }
+    ]
+}

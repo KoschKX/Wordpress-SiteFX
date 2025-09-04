@@ -1,0 +1,111 @@
+{
+    "name": "Fog",
+    "description": "Creates a realistic fog effect that drifts across the screen",
+    "version": "1.0.0",
+    "author": "SiteFX",
+    "category": "Atmospheric",
+    "dependencies": [],
+    "settings": {
+        "enabled": true,
+        "opacity": 66,
+        "blendmode": "soft-light",
+        "colorA": "#ffffff",
+        "colorB": "#ffffff",
+        "light": 50,
+        "swirl_speed": 30,
+        "mask_id": "none",
+        "framerate": 60,
+        "zindex": 1,
+        "pages": "*"
+    },
+    "files": {
+        "script": "script.js",
+        "style": "style.css",
+        "preview": "preview.png"
+    },
+    "controls": [
+        {
+            "key": "enabled",
+            "label": "Enabled",
+            "type": "toggle",
+            "default": true
+        },
+        {
+            "key": "opacity",
+            "label": "Opacity",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 66
+        },
+        {
+            "key": "blendmode",
+            "label": "Blend Mode",
+            "type": "select",
+            "options": ["color", "color-burn", "color-dodge", "darken", "difference", "exclusion", "hard-light", "hue", "lighten", "luminosity", "multiply", "normal", "overlay", "plus-lighter", "saturation", "screen", "soft-light"],
+            "default": "soft-light"
+        },
+        {
+            "key": "colora",
+            "label": "ColorA",
+            "type": "color",
+            "default": "#ffffff"
+        },
+        {
+            "key": "colorb",
+            "label": "Light ColorB",
+            "type": "color",
+            "default": "#ffffff"
+        },
+        {
+            "key": "light",
+            "label": "light",
+            "type": "range",
+            "min": 1,
+            "max": 100,
+            "step": 1,
+            "default": 50
+        },
+
+        {
+            "key": "swirl_speed",
+            "label": "Swirl Speed (seconds)",
+            "type": "range",
+            "min": 5,
+            "max": 120,
+            "step": 5,
+            "default": 30
+        },
+        {
+            "key": "framerate",
+            "label": "Framerate (FPS)",
+            "type": "range",
+            "min": 15,
+            "max": 120,
+            "step": 1,
+            "default": 60
+        },
+        {
+            "key": "zindex",
+            "label": "Layer",
+            "type": "range",
+            "min": -1,
+            "max": 999,
+            "step": 1,
+            "default": 1
+        },
+        {
+            "key": "mask_id",
+            "label": "Mask ID",
+            "type": "text",
+            "default": "none"
+        },
+        {
+            "key": "pages",
+            "label": "Pages (Separated by comma)",
+            "type": "text",
+            "default": "*"
+        }
+    ]
+}

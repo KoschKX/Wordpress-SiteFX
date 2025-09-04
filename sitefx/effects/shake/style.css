@@ -1,0 +1,77 @@
+:root{
+    --shake_opacity: 1;
+    --shake_blendmode: normal;
+    --shake_maskimage: none;
+    --shake_zindex: 0;
+    --shake_maskrepeat: no-repeat;
+    --shake_maskposition: center center;
+    --shake_masksize: auto 100%;
+}
+
+#sitefx_shake{
+    position: absolute; width: 100%; height: 100%; top: 0; left: 0;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+#sitefx_shake .sitefx_container{
+    position: absolute; width: 100%; height: 100%; top: 0; left: 0;
+
+}
+
+#sitefx_shake .capture{
+    display: none;
+}
+
+#sitefx_shake{
+    mix-blend-mode: var(--shake_blendmode);
+    z-index: var(--shake_zindex);
+    mask-image: var(--shake_maskimage);
+    mask-repeat: var(--shake_maskrepeat);
+    mask-position: var(--shake_maskposition);
+    mask-size: var(--shake_masksize);
+
+}
+
+#sitefx_shake .sitefx_container canvas{
+
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+@media (max-aspect-ratio: 16/9) {
+  #shake{
+    mask-size: 100% 100%;
+  }
+}
+
+/*
+@-webkit-keyframes shakeAnimation {
+  from {
+    opacity: 0;
+  }
+  50% {
+    opacity: 0;
+  }
+  85% {
+    opacity: 0;
+  }
+  87% {
+    opacity: 0;
+  }
+  92% {
+    opacity: 0;
+    width: 100%;
+  }
+  95% {
+    opacity: var(--shake_opacity);
+    width: 101%;
+  }
+  to {
+    opacity: 0;
+    width: 100%;
+  }
+}
+*/

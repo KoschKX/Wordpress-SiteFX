@@ -1,0 +1,43 @@
+:root{
+    --leaves_opacity: 1.0;
+    --leaves_blendmode: normal;
+    --leaves_maskimage: none;
+    --leaves_maskrepeat: no-repeat;
+    --leaves_maskposition: center center;
+    --leaves_masksize: auto 100%;
+    --leaves_zindex: 0;
+}
+
+#sitefx_leaves{
+  position: fixed; width: 100%; height: 100%; top: 0; left: 0;
+
+  /* mix-blend-mode: screen !important; */
+  
+  pointer-events: none;
+}
+
+#sitefx_leaves .sitefx_container{
+  position: absolute; width: 100%; height: 100%; top: 0; left: 0;
+}
+
+#sitefx_leaves{
+  opacity: var(--leaves_opacity);
+  mix-blend-mode: var(--leaves_blendmode);
+
+  z-index: var(--leaves_zindex);
+
+  mask-image: var(--leaves_maskimage);
+  mask-repeat: var(--leaves_maskrepeat);
+  mask-position: var(--leaves_maskposition);
+  mask-size: var(--leaves_masksize);
+
+  pointer-events: none;
+}
+
+#sitefx_leaves canvas{
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: block;
+}
+

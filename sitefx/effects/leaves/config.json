@@ -1,0 +1,198 @@
+{
+    "name": "Leaves",
+    "description": "Animated falling leaves with realistic physics",
+    "version": "1.0.0",
+    "author": "SiteFX",
+    "category": "Seasonal",
+    "dependencies": [],
+    "settings": {
+    "enabled": true,
+    "opacity": 33,
+    "blendmode": "multiply",
+    "mask_id": "none",
+    "size_small": 6,
+    "size_large": 18,
+    "count": 150,
+    "colora": "#320000",
+    "colorb": "#003232",
+    "colorc": "#323200",
+    "fall_slow": 25,
+    "fall_fast": 50,
+    "sway_slow": 10,
+    "sway_fast": 50,
+    "flip_slow": 15,
+    "flip_fast": 100,
+    "rotation_fast": 15,
+    "rotation_slow": 75,
+    "wind_intensity": 0.45,
+    "turbulence": 0.09,
+    "gust_intensity": 1.7,
+    "gust_frequency": 0.006,
+    "gust_duration": 140,
+    "update_interval": 50,
+    "bounds": 1000,
+    "gravity": 2.5,
+    "framerate": 60,
+    "zindex": 0,
+    "pages": "home"
+
+    },
+    "files": {
+        "script": "script.js",
+        "style": "style.css",
+        "preview": "preview.png"
+    },
+    "controls": [
+        {
+            "key": "enabled",
+            "label": "Enabled",
+            "type": "toggle",
+            "default": true
+        },
+        {
+            "key": "opacity",
+            "label": "Opacity",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 100
+        },
+        {
+            "key": "blendmode",
+            "label": "Blend Mode",
+            "type": "select",
+            "options": ["color", "color-burn", "color-dodge", "darken", "difference", "exclusion", "hard-light", "hue", "lighten", "luminosity", "multiply", "normal", "overlay", "plus-lighter", "saturation", "screen", "soft-light"],
+            "default": "normal"
+        },
+        {
+            "key": "size_small",
+            "label": "Size (Small)",
+            "type": "range",
+            "min": 1,
+            "max": 20,
+            "step": 1,
+            "default": 7
+        },
+        {
+            "key": "size_large",
+            "label": "Size (Large)",
+            "type": "range",
+            "min": 1,
+            "max": 30,
+            "step": 1,
+            "default": 15
+        },
+        {
+            "key": "count",
+            "label": "Count",
+            "type": "range",
+            "min": 1,
+            "max": 300,
+            "step": 1,
+            "default": 60
+        },
+        {
+            "key": "color_a",
+            "label": "Leaf Color A",
+            "type": "color",
+            "default": "#320000"
+        },
+        {
+            "key": "color_b",
+            "label": "Leaf Color B",
+            "type": "color",
+            "default": "#003232"
+        },
+        {
+            "key": "color_c",
+            "label": "Leaf Color C",
+            "type": "color",
+            "default": "#323200"
+        },
+        {
+            "key": "wind_intensity",
+            "label": "Wind Intensity",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 15
+        },
+        {
+            "key": "turbulence",
+            "label": "Turbulence",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 1
+        },
+        {
+            "key": "gust_intensity",
+            "label": "Gust Intensity",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 25
+        },
+        {
+            "key": "gust_frequency",
+            "label": "Gust Frequency",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 6
+        },
+        {
+            "key": "gust_duration",
+            "label": "Gust Duration",
+            "type": "range",
+            "min": 10,
+            "max": 100,
+            "step": 1,
+            "default": 50
+        },
+        {
+            "key": "bounds",
+            "label": "Boundary Size",
+            "type": "range",
+            "min": 100,
+            "max": 1000,
+            "step": 100,
+            "default": 1000
+        },
+        {
+            "key": "framerate",
+            "label": "Framerate (FPS)",
+            "type": "range",
+            "min": 15,
+            "max": 120,
+            "step": 1,
+            "default": 60
+        },
+        {
+            "key": "zindex",
+            "label": "Layer",
+            "type": "range",
+            "min": -1,
+            "max": 999,
+            "step": 1,
+            "default": 0
+        },
+        {
+            "key": "mask_id",
+            "label": "Mask ID",
+            "type": "text",
+            "default": "none"
+        },
+        {
+            "key": "pages",
+            "label": "Pages (Separated by comma)",
+            "type": "text",
+            "default": "home"
+        }
+    ]
+}

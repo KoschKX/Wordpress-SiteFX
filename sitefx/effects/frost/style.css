@@ -1,0 +1,124 @@
+:root{
+    --frost_opacity: 0.04;
+    --frost_blendmode: screen;
+    --frost_frequency: 30s;
+    --frost_fade_duration: 15;
+    --frost_maskimage: none;
+    --frost_maskrepeat: no-repeat;
+    --frost_maskposition: center center;
+    --frost_masksize: auto 100%;
+    --frost_zindex: 0;
+}
+
+#sitefx_frost {
+    position: absolute; inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+#sitefx_frost .sitefx_container{
+    position: fixed; width: 100%; height: 100%; top: 0; left: 0;
+
+    background-image: url(../../img/frost.png);
+    background-size: cover;
+
+    -webkit-animation-timing-function: linear;
+    -webkit-animation-duration: var(--frost_frequency);
+    -webkit-animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-duration: var(--frost_frequency);
+    animation-iteration-count: infinite;
+
+    pointer-events: none;
+}
+
+
+#sitefx_frost{
+    mix-blend-mode: var(--frost_blendmode);
+    
+    z-index: var(--frost_zindex);
+
+    mask-image: var(--frost_maskimage);
+    mask-repeat: var(--frost_maskrepeat);
+    mask-position: var(--frost_maskposition);
+    mask-size: var(--frost_masksize);
+}
+
+@-webkit-keyframes frostAnimation {
+  from {
+    opacity: 0;
+  }
+  70% {
+    opacity: 0;
+  }
+  75% {
+    opacity: var(--frost_opacity);
+  }
+  85% {
+    opacity: var(--frost_opacity);
+  }
+  95% {
+    opacity: 0.01;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes frostAnimation {
+  from {
+    opacity: 0;
+  }
+  70% {
+    opacity: 0;
+  }
+  75% {
+    opacity: var(--frost_opacity);
+  }
+  85% {
+    opacity: var(--frost_opacity);
+  }
+  95% {
+    opacity: 0.01;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+
+@-webkit-keyframes forceFreeze {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: var(--frost_opacity);
+  }
+}
+
+@keyframes forceFreeze {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: var(--frost_opacity);
+  }
+}
+
+@-webkit-keyframes forceUnFreeze {
+  from {
+    opacity: 0.066;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes forceUnFreeze {
+  from {
+    opacity: 0.066;
+  }
+  to {
+    opacity: 0;
+  }
+}

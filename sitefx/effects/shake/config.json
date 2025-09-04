@@ -1,0 +1,72 @@
+{
+    "name": "Shake",
+    "description": "Creates a subtle screen shake effect",
+    "version": "1.0.0",
+    "author": "SiteFX",
+    "category": "Animation",
+    "dependencies": [],
+    "settings": {
+        "enabled": true,
+        "opacity": 33,
+        "blendmode": "normal",
+        "mask_id": "#bg",
+        "zindex": 0,
+        "pages": "home"
+    },
+    "files": {
+        "script": "script.js",
+        "style": "style.css",
+        "preview": "preview.png"
+    },
+    "controls": [
+        {
+            "key": "enabled",
+            "label": "Enabled",
+            "type": "toggle",
+            "default": true
+        },
+        {
+            "key": "opacity",
+            "label": "Opacity",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "default": 33
+        },
+        {
+            "key": "blendmode",
+            "label": "Blend Mode",
+            "type": "select",
+            "options": ["color", "color-burn", "color-dodge", "darken", "difference", "exclusion", "hard-light", "hue", "lighten", "luminosity", "multiply", "normal", "overlay", "plus-lighter", "saturation", "screen", "soft-light"],
+            "default": "normal"
+        },
+        {
+            "key": "image",
+            "label": "Image",
+            "type": "image",
+            "default": ""
+        },
+        {
+            "key": "mask_id",
+            "label": "Mask ID",
+            "type": "text",
+            "default": "#bg"
+        },
+        {
+            "key": "zindex",
+            "label": "Layer",
+            "type": "range",
+            "min": 0,
+            "max": 999,
+            "step": 1,
+            "default": 0
+        },
+        {
+            "key": "pages",
+            "label": "Pages (Separated by comma)",
+            "type": "text",
+            "default": "home"
+        }
+    ]
+}

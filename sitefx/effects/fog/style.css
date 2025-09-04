@@ -1,0 +1,39 @@
+:root{
+    --fog_opacity: 0.066;
+    --fog_blendmode: lighten;
+    --fog_swirl_speed: 30s;
+    --fog_zindex: 1;
+    --fog_maskrepeat: no-repeat;
+    --fog_maskposition: center center;
+    --fog_masksize: auto 100%;
+}
+
+#sitefx_fog
+{
+    position: fixed; width: 100%; height: 100%; top: 0; left: 0;
+    pointer-events: none;
+}
+
+#sitefx_fog .sitefx_container,
+#sitefx_fog canvas
+{
+    width: 100% !important; 
+    height: 100% !important; 
+}
+
+/* BLEND */
+
+  #sitefx_fog
+  { 
+    opacity: var(--fog_opacity);
+    mix-blend-mode: var(--fog_blendmode);
+
+    z-index: var(--fog_zindex);
+
+    mask-image: var(--fog_maskimage);
+    mask-repeat: var(--fog_maskrepeat);
+    mask-position: var(--fog_maskposition);
+    mask-size: var(--fog_masksize);
+    
+    pointer-events: none;
+  }
